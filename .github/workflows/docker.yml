@@ -68,7 +68,7 @@ jobs:
       # Before anything is pushed: the x86_64 image runs and builds the
       # showcase without errors or warnings.
       - name: Build the x86_64 image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: docker/tfw.Dockerfile
@@ -96,7 +96,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push both architectures
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: docker/tfw.Dockerfile
